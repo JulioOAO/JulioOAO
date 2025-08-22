@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Julio OAO!
+# 👋 Hi there, I'm Julio Arias!
 
 Welcome to my GitHub!  
 I’m a **Data Analyst** at [Revista32.mx](https://revista32.mx), where I turn data into insights, spreadsheets into stories, and coffee into code.
